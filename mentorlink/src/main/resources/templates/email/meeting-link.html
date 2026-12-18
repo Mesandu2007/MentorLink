@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Meeting Link Available - MentorLink</title>
+</head>
+<body style="margin:0; padding:0; background-color:#f4f7fb; font-family:Arial,sans-serif;">
+
+<table width="100%" cellpadding="0" cellspacing="0" style="padding:40px 10px;">
+    <tr>
+        <td align="center">
+
+            <table width="600" cellpadding="0" cellspacing="0"
+                   style="background-color:#ffffff; border-radius:12px;">
+
+                <tr>
+                    <td style="background-color:#2563eb; padding:30px; text-align:center;">
+                        <h1 style="color:#ffffff; margin:0;">MentorLink</h1>
+                        <p style="color:#dbeafe;">Get ready for your mentoring session</p>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td style="padding:35px; color:#334155;">
+
+                        <h2 style="color:#16a34a;">Your Meeting Link Is Ready!</h2>
+
+                        <p>Hello <strong th:text="${studentName}">Student</strong>,</p>
+
+                        <p>
+                            <strong th:text="${mentorName}">Mentor</strong>
+                            has added the meeting link for your mentoring session.
+                        </p>
+
+                        <h3 style="color:#1e293b;">Session Details</h3>
+
+                        <p>
+                            <strong>Date:</strong>
+                            <span th:text="${bookingDate}">Date</span>
+                        </p>
+
+                        <p>
+                            <strong>Start Time:</strong>
+                            <span th:text="${startTime}">Start Time</span>
+                        </p>
+
+                        <div style="background-color:#eff6ff; padding:20px;
+                                    border-radius:8px; margin-top:20px;">
+
+                            <p style="margin-top:0;"><strong>Join Your Session</strong></p>
+
+                            <a th:href="${meetingLink}"
+                               th:text="${meetingLink}"
+                               style="color:#2563eb; word-break:break-all;">
+                                Meeting Link
+                            </a>
+
+                        </div>
+
+                        <p style="margin-top:25px;">
+                            Please join the meeting at the scheduled time.
+                            We hope you have a productive session!
+                        </p>
+
+                        <p>Best regards,<br><strong>MentorLink Team</strong></p>
+
+                    </td>
+                </tr>
+
+                <tr>
+                    <td style="background-color:#f1f5f9; padding:20px; text-align:center;
+                               color:#64748b; font-size:12px;">
+                        © 2026 MentorLink. All rights reserved.
+                    </td>
+                </tr>
+
+            </table>
+
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>

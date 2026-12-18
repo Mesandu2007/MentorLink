@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Booking Accepted - MentorLink</title>
+</head>
+<body style="margin:0; padding:0; background-color:#f4f7fb; font-family:Arial,sans-serif;">
+
+<table width="100%" cellpadding="0" cellspacing="0" style="padding:40px 10px;">
+    <tr>
+        <td align="center">
+
+            <table width="600" cellpadding="0" cellspacing="0"
+                   style="background-color:#ffffff; border-radius:12px;">
+
+                <tr>
+                    <td style="background-color:#2563eb; padding:30px; text-align:center;">
+                        <h1 style="color:#ffffff; margin:0;">MentorLink</h1>
+                        <p style="color:#dbeafe;">Your learning journey starts here</p>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td style="padding:35px; color:#334155;">
+
+                        <h2 style="color:#16a34a;">Booking Accepted!</h2>
+
+                        <p>Hello <strong th:text="${studentName}">Student</strong>,</p>
+
+                        <p>
+                            Great news! Your booking request has been accepted by
+                            <strong th:text="${mentorName}">Mentor</strong>.
+                        </p>
+
+                        <p>
+                            Your booking is now awaiting payment.
+                            Please review the payment instructions in your
+                            MentorLink account.
+                        </p>
+
+                        <h3 style="color:#1e293b;">Session Details</h3>
+
+                        <table width="100%" cellpadding="10"
+                               style="background-color:#f8fafc; border-radius:8px;">
+
+                            <tr>
+                                <td><strong>Mentor</strong></td>
+                                <td th:text="${mentorName}">Mentor Name</td>
+                            </tr>
+
+                            <tr>
+                                <td><strong>Date</strong></td>
+                                <td th:text="${bookingDate}">Date</td>
+                            </tr>
+
+                            <tr>
+                                <td><strong>Start Time</strong></td>
+                                <td th:text="${startTime}">Start Time</td>
+                            </tr>
+
+                            <tr>
+                                <td><strong>End Time</strong></td>
+                                <td th:text="${endTime}">End Time</td>
+                            </tr>
+
+                            <tr>
+                                <td><strong>Session Fee</strong></td>
+                                <td>
+                                    Rs. <span th:text="${sessionFee}">3000</span>
+                                </td>
+                            </tr>
+
+                        </table>
+
+                        <p style="margin-top:25px;">
+                            Please complete the payment process to confirm your session.
+                        </p>
+
+                        <p>Best regards,<br><strong>MentorLink Team</strong></p>
+
+                    </td>
+                </tr>
+
+                <tr>
+                    <td style="background-color:#f1f5f9; padding:20px; text-align:center;
+                               color:#64748b; font-size:12px;">
+                        © 2026 MentorLink. All rights reserved.
+                    </td>
+                </tr>
+
+            </table>
+
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>
